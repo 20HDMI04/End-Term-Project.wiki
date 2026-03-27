@@ -1,1 +1,1 @@
-# Welcome to the End-Term-Project wiki!
+# Welcome to the Readsy wiki!
