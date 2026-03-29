@@ -3,7 +3,7 @@
 <div align="center">
   <p>
     <b>Projekt Architektúra Dokumentáció</b> • 
-    <a href="https://github.com/20HDMI04/End-Term-Project/wiki/Overview">Főoldal</a> • 
+    <a href="https://github.com/20HDMI04/End-Term-Project/wiki">Főoldal</a> • 
     <a href="https://github.com/USER/REPO/wiki/API-Reference">Adatbázis Dokumentáció</a> • 
     <a href="https://github.com/20HDMI04/End-Term-Project/wiki/Overview">Infrastruktúra</a>
   </p>
