@@ -1,7 +1,7 @@
 
 # 🚀 Üdvözöljük a Readsy Wiki oldalán\!
 
-Ez a repoegy modern, nagy teljesítményű **Full-stack Monorepo**, amely a legújabb technológiákat ötvözi a skálázhatóság és a biztonság érdekében. Az architektúra központjában a szeparált felelősségi körök és a felhő-natív fejlesztési élmény állnak.
+Ez a repo egy modern, nagy teljesítményű **Full-stack Monorepo**, amely a legújabb technológiákat ötvözi a skálázhatóság és a biztonság érdekében. Az architektúra központjában a szeparált felelősségi körök és a felhő-natív fejlesztési élmény állnak.
 
 ## 📖 Navigáció
 
