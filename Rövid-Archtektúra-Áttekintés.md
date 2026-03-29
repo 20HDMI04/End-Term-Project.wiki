@@ -18,19 +18,18 @@ A rendszer egy modern, monorepo alapú felépítést követ, ahol a frontend és
 ## 🛠️ Technológiai Stack
 
 ### Core Frameworks & Tools
-* **Monorepo Management:** [[Turborepo](https://turbo.build/)](https://turbo.build/) (v2.8.14)
-* **Package Manager:** [[pnpm](https://pnpm.io/)](https://pnpm.io/) (v10.30.3)
-* **Runtime:** Node.js + [[TypeScript](https://www.typescriptlang.org/)](https://www.typescriptlang.org/) (v5.9.2)
-* **Backend Framework:** [[NestJS](https://nestjs.com/)](https://nestjs.com/) v11+ (Fastify alapokon a nagy teljesítményért)
-* **Frontend Framework:** [[Next.js](https://nextjs.org/)](https://nextjs.org/) v15+ (React 18.3.1)
+* **Monorepo Management:** [Turborepo](https://turbo.build/) (v2.8.14)
+* **Package Manager:** [pnpm](https://pnpm.io/) (v10.30.3)
+* **Runtime:** Node.js + [TypeScript](https://www.typescriptlang.org/) (v5.9.2)
+* **Backend Framework:** [NestJS](https://nestjs.com/) v11+ (Fastify alapokon a nagy teljesítményért)
+* **Frontend Framework:** [React](https://react.dev/) v15+ (React 18.3.1)
 
 ### Adatkezelés és Tárolás
-* **ORM:** [[Prisma](https://www.prisma.io/)](https://www.prisma.io/) (v6.4.1)
+* **ORM:** [Prisma](https://www.prisma.io/) (v6.4.1)
 * **Primary Database:** PostgreSQL (v17)
 * **File Storage:** AWS S3 (Fejlesztéshez: **LocalStack**)
 * **API kliens:** Axios és NestJS Axios modul.
 
----
 
 ## 🐳 Docker Szolgáltatások (Infrastruktúra)
 
@@ -43,14 +42,12 @@ A helyi fejlesztéshez az alábbi konténereket futtatjuk:
 | `supertokens` | `supertokens-postgresql` | `3567` | Az "Auth-as-a-service" réteg, amely kezeli a sessionöket és loginokat. |
 | `localstack` | `localstack-persist` | `4566` | Helyi AWS emuláció (S3 és IAM szolgáltatásokhoz). |
 
----
 
 ## 🔐 Hitelesítés és Biztonság
 A projekt a **Supertokens**-t használja, amely leválasztja a biztonsági logikát az üzleti logikáról.
 * **Munkamenet kezelés:** Cookie-alapú, automatikus token frissítéssel (Refresh Token).
 * **Backend integráció:** A NestJS middleware szinten ellenőrzi a Supertokens sessionöket.
 
----
 
 ## 📁 Fájltárolás (S3)
 A projekt az `@aws-sdk/client-s3` csomagot használja a fájlok kezelésére. 
