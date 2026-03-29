@@ -1,1 +1,39 @@
-Welcome to the End-Term-Project wiki!
+
+# 🚀 Üdvözöljük a Readsy Wiki oldalán\!
+
+Ez a repoegy modern, nagy teljesítményű **Full-stack Monorepo**, amely a legújabb technológiákat ötvözi a skálázhatóság és a biztonság érdekében. Az architektúra központjában a szeparált felelősségi körök és a felhő-natív fejlesztési élmény állnak.
+
+## 📖 Navigáció
+
+Gyorselérés a legfontosabb szekciókhoz:
+
+  * [Architektúránk](https://github.com/20HDMI04/End-Term-Project/blob/main/documentation/overview.md) – Részletes technikai felépítés és Docker szolgáltatások.
+  * [Architektúra Wiki](https://github.com/20HDMI04/End-Term-Project/wiki/Overview) - Kevésbé részletes inkább összefoglaló
+  * [Telepítési útmutató](https://github.com/20HDMI04/End-Term-Project/blob/main/SETUP.md) – Hogyan indítsd el a fejlesztői környezetet helyileg.
+  * WIP – Prisma modellek és PostgreSQL struktúra.
+  * [Backend Dokumentáció](https://20hdmi04.github.io/End-Term-Project/) – Service-ek leírása
+
+-----
+
+## 🏗️ Főbb modulok
+
+A projekt egy monorepo struktúrát követ, amelyet a **Turborepo** vezérel:
+
+| Elérése | Leírás | Technológia |
+| :--- | :--- | :--- |
+| `apps/web` | Új, reszponzív felhasználói felület. | React |
+| `apps/mobile` | Modern, mobil felhasználói felület. | React Native |
+| `apps/backend` | Nagy teljesítményű API és üzleti logika. | NestJS (Fastify), Prisma |
+| `apps/backend/prisma` | Közös adatbázis sémák és Prisma kliens. | PostgreSQL, Prisma |
+| `apps/backend/auth` | Központi hitelesítési és session kezelő modul. | Supertokens |
+
+
+-----
+
+## 🛠️ Fejlesztői Környezet & Infrastruktúra
+
+A lokális fejlesztést egy komplex Docker környezet segíti, amely emulálja a felhőalapú szolgáltatásokat:
+
+  * **Adatbázis:** Két különálló PostgreSQL példány (App és Auth).
+  * **Hitelesítés:** Supertokens Core szolgáltatás.
+  * **Cloud Storage:** LocalStack (S3 emuláció) a fájlfelöltések teszteléséhez.
