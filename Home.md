@@ -10,7 +10,7 @@ Gyorselérés a legfontosabb szekciókhoz:
   * [Architektúránk](https://github.com/20HDMI04/End-Term-Project/blob/main/documentation/overview.md) – Részletes technikai felépítés és Docker szolgáltatások.
   * [Architektúra Wiki](https://github.com/20HDMI04/End-Term-Project/wiki/Overview) - Kevésbé részletes inkább összefoglaló
   * [Telepítési útmutató](https://github.com/20HDMI04/End-Term-Project/blob/main/SETUP.md) – Hogyan indítsd el a fejlesztői környezetet helyileg.
-  * WIP – Prisma modellek és PostgreSQL struktúra.
+  * [Adatbázis Dokumentáció](https://github.com/20HDMI04/End-Term-Project/wiki/Adatb%C3%A1zis-Dokument%C3%A1ci%C3%B3)– Prisma modellek és PostgreSQL struktúra.
   * [Backend Dokumentáció](https://20hdmi04.github.io/End-Term-Project/) – Service-ek leírása
 
 -----
