@@ -4,7 +4,7 @@
 
 A **Readsy** egy modern könyvszkennelő és gyűjteménykezelő alkalmazás. Az alkalmazás lehetővé teszi a felhasználók számára, hogy vonalkód alapján rögzítsék könyveiket, felfedezzenek újdonságokat és kezeljék saját könyvtárukat.
 
-  * **Platform:** iOS és Android (Expo SDK 52)
+  * **Platform:** iOS (nem tesztelt ebben környezetben és nem készült hivatalos build IOS-hez) és Android (Expo SDK 52)
   * **Fő technológiák:** React Native, Expo Router, Supertokens (Auth), Google Sign-in.
   * **Fejlesztés során fontos tool-ok:** Zrok, Grok Tunnel-ek a Képekhez és a Backendhez. (fontos a linkeket meg kell változtatni ha saját magad indítod a backend-et és az S3-mat mert azok statikusan hard code-oltak.)
 
