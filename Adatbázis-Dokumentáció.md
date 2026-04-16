@@ -85,4 +85,7 @@ npx prisma generate
 * Cascade: Ha egy User vagy Book törlésre kerül, a hozzá szorosan kapcsolódó rekordok (pl. Rating, Comment, Favorite*) automatikusan törlődnek.
 * Restrict: Az Author nem törölhető, amíg legalább egy Book tartozik hozzá a rendszerben, megakadályozva ezzel az árva rekordok kialakulását.
 
+## Backend SQL if you need it because KKK needs it appearantly
+[THE FILE](https://github.com/20HDMI04/ReadsyTermlySite/blob/CODE/dump-libraryDb-202604160846.sql)
+
 *Utoljára frissítve `prisma.schema` alapján.* - [Prisma Séma](https://github.com/20HDMI04/End-Term-Project/blob/main/apps/backend/prisma/schema.prisma)
