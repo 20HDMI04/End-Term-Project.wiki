@@ -13,7 +13,6 @@ A rendszer egy modern, monorepo alapú felépítést követ, ahol a frontend és
 4.  **Adatbázisok:** Különálló PostgreSQL példányok az alkalmazás adataihoz és a hitelesítéshez.
 5.  **Cloud Native szolgáltatások:** S3 kompatibilis tárolás (LocalStack-en keresztül).
 
----
 
 ## 🛠️ Technológiai Stack
 
