@@ -2,6 +2,8 @@
 
 Ez az oldal a projekt adatmodelljét, az entitások közötti kapcsolatokat és az adatbázis-infrastruktúrát mutatja be a Prisma séma alapján.
 
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/7ef95e5a-855a-40bb-ab70-1971a1c221ca" />
+
 ## 🏛️ Infrastruktúra
 A projekt **PostgreSQL** adatbázist használ, amelyet **Prisma ORM** segítségével kezelünk. A fejlesztői környezetben két különálló adatbázis példány fut (a Docker Compose konfiguráció alapján):
 
