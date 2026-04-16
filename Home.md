@@ -13,7 +13,6 @@ Gyorselérés a legfontosabb szekciókhoz:
   * [Adatbázis Dokumentáció](https://github.com/20HDMI04/End-Term-Project/wiki/Adatb%C3%A1zis-Dokument%C3%A1ci%C3%B3)– Prisma modellek és PostgreSQL struktúra.
   * [Backend Dokumentáció](https://20hdmi04.github.io/End-Term-Project/) – Service-ek leírása
 
------
 
 ## 🏗️ Főbb modulok
 
@@ -28,7 +27,6 @@ A projekt egy monorepo struktúrát követ, amelyet a **Turborepo** vezérel:
 | `apps/backend/auth` | Központi hitelesítési és session kezelő modul. | Supertokens |
 
 
------
 
 ## 🛠️ Fejlesztői Környezet & Infrastruktúra
 
