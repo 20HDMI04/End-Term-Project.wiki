@@ -16,6 +16,7 @@ A **Readsy** egy modern könyvszkennelő és gyűjteménykezelő alkalmazás. Az
   * **Legutolsó Preview Build:** [👉 Kattints az Expo Build megnyitásához](https://expo.dev/accounts/hdmi/projects/readsy/builds/59f92a13-6d33-476f-9e8e-9e0355971ec9)
   * **User Story Dokumentáció:** [📑 User Stories megnyitása](https://github.com/20HDMI04/End-Term-Project/blob/main/documentation/mobile_user_story.md)
   * **Tesztelési Napló (Google Docs):** [📊 Tesztelési Napló megnyitása](https://www.google.com/search?q=ide-a-link)
+  * **Setup:** [🛠️ Bővebben a Setupról](https://github.com/20HDMI04/End-Term-Project/blob/main/SETUP.md)
   * **Fejlesztői környezet (Environment):** `.env` fájlok nincsenek hanem az expo-ban kell megadni a környezeti változókat
 
 
