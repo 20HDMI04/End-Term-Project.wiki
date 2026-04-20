@@ -4,7 +4,9 @@
     <b>Projekt Architektúra Dokumentáció</b> • 
     <a href="https://github.com/20HDMI04/End-Term-Project/wiki">Főoldal</a> • 
     <a href="https://github.com/20HDMI04/End-Term-Project/wiki/Adatb%C3%A1zis-Dokument%C3%A1ci%C3%B3">Adatbázis Dokumentáció</a> • 
-    <a href="https://github.com/20HDMI04/End-Term-Project/wiki/Overview">Infrastruktúra</a>
+    <a href="https://github.com/20HDMI04/End-Term-Project/wiki/Overview">Infrastruktúra</a> •
+<a href="https://20hdmi04.github.io/ReadsyTermlySite/">Privacy Policy</a> •
+<a href="https://github.com/20HDMI04/ReadsyTermlySite">Egyéb dokumentumok</a>
   </p>
   
   <table>
