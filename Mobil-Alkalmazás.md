@@ -19,7 +19,7 @@ A **Readsy** egy modern könyvszkennelő és gyűjteménykezelő alkalmazás. Az
   * **Design (UI/UX):** [🎨 Figma Design lap](https://www.figma.com/design/4agkxjFw9GtK16Cn7wt5GA/Readsy-Logo-and-Typography-Ideas?node-id=37-41&t=ha0xu4n2jE6ly7uT-1)
   * **Setup:** [🛠️ Bővebben a Setupról](https://github.com/20HDMI04/End-Term-Project/blob/main/SETUP.md)
   * **Fejlesztői környezet (Environment):** `.env` fájlok nincsenek hanem az expo-ban kell megadni a környezeti változókat
-
+  * **Felhasználói Dokumentáció:** [📄 Bővebben](https://docs.google.com/document/d/10yWA0xI9P1a02gN2lvECFQCFOgvT84zun5xRh68q51w/edit?usp=sharing)
 
 
 ### 📦 Főbb Függőségek
