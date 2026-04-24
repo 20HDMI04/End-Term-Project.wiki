@@ -12,6 +12,8 @@ Gyorselérés a legfontosabb szekciókhoz:
   * [Telepítési útmutató](https://github.com/20HDMI04/End-Term-Project/blob/main/SETUP.md) – Hogyan indítsd el a fejlesztői környezetet helyileg.
   * [Adatbázis Dokumentáció](https://github.com/20HDMI04/End-Term-Project/wiki/Adatb%C3%A1zis-Dokument%C3%A1ci%C3%B3)– Prisma modellek és PostgreSQL struktúra.
   * [Backend Dokumentáció](https://20hdmi04.github.io/End-Term-Project/) – Service-ek leírása
+  * [Web Felhasználói Dokumentáció](https://docs.google.com/document/d/1xPXkpKp1Xsk4bOHyUZC719hoj2b3AT2Ua-zGemYndo8/edit?usp=sharing)
+  * [Mobil Felhasználói Dokumentáció](https://docs.google.com/document/d/10yWA0xI9P1a02gN2lvECFQCFOgvT84zun5xRh68q51w/edit?usp=sharing)
 
 
 ## 🏗️ Főbb modulok
